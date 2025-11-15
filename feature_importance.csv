@@ -1,0 +1,42 @@
+feature,importance
+Payment Format_Cheque,0.24566828832202256
+Payment Format_Credit Card,0.19945582056346717
+Timestamp,0.11870175638838407
+Account,0.09317741251789104
+Payment Format_Reinvestment,0.0780000081580019
+Payment Format_Cash,0.05909447468053995
+From Bank,0.0571208214430293
+Account.1,0.03833019932888108
+Payment Format_Wire,0.029278901344297174
+To Bank,0.016506584381014475
+Payment Currency_Saudi Riyal,0.011588926280202484
+Amount Paid,0.008308764538117646
+Amount Received,0.007502540922404069
+Receiving Currency_Saudi Riyal,0.0072778885687409915
+Payment Currency_Bitcoin,0.00514757192733527
+Payment Format_Bitcoin,0.004183326712721939
+Receiving Currency_Bitcoin,0.004180505521592322
+Receiving Currency_US Dollar,0.001702756707819056
+Payment Currency_Euro,0.0016697438569243436
+Receiving Currency_Euro,0.0016447117658534172
+Payment Currency_US Dollar,0.0015921742128902714
+Receiving Currency_Shekel,0.0009633392124516494
+Payment Currency_Shekel,0.0008620959423445952
+Payment Currency_Canadian Dollar,0.0007812023659296586
+Payment Currency_Swiss Franc,0.000745143226524121
+Receiving Currency_Canadian Dollar,0.0006449506494050729
+Receiving Currency_Rupee,0.0006060679051957776
+Receiving Currency_Ruble,0.0005257177306690875
+Payment Currency_Mexican Peso,0.00045006308010897344
+Receiving Currency_Swiss Franc,0.00044860221410608246
+Payment Currency_Rupee,0.0004296409180772921
+Payment Currency_Yuan,0.0004286620165531133
+Payment Currency_Ruble,0.0004171483781106393
+Receiving Currency_Yen,0.00039550193038398506
+Payment Currency_Yen,0.0003810571620307175
+Receiving Currency_Yuan,0.0003755864950825241
+Payment Currency_UK Pound,0.0003692751072841265
+Receiving Currency_UK Pound,0.0003590835121049967
+Receiving Currency_Mexican Peso,0.0003291092513003545
+Receiving Currency_Brazil Real,0.00018804633125088852
+Payment Currency_Brazil Real,0.00016652842895567753
